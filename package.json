@@ -1,0 +1,17 @@
+{
+  "name": "roadmap-tracker-mern",
+  "version": "1.0.0",
+  "description": "Roadmap Tracker for Career Goals",
+  "scripts": {
+    "start": "node server/server.js",
+    "server": "nodemon server/server.js",
+    "client": "npm start --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "npm run build --prefix client",
+    "seed": "node server/seed.js",
+    "install-all": "npm install && npm install --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
